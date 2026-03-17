@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Backend Test</h1>
+    <div id="result">Testing...</div>
+    <script>
+        fetch('/movies')
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('result').innerHTML = 
+                    '✅ SUCCESS! Found ' + data.length + ' movies';
+            })
+            .catch(err => {
+                document.getElementById('result').innerHTML = 
+                    '❌ ERROR: ' + err.message;
+            });
+    </script>
+</body>
+</html>

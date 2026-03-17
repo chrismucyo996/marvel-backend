@@ -1,0 +1,20 @@
+### Test home
+GET http://localhost:3000
+
+### Get all movies
+GET http://localhost:3000/movies
+
+### Get movie by ID (try 1, 6, 22)
+GET http://localhost:3000/movies/1
+
+### Get Phase 1 movies
+GET http://localhost:3000/phase/phase1
+
+### Get Phase 3 movies
+GET http://localhost:3000/phase/phase3
+
+### Search for "iron"
+GET http://localhost:3000/search?q=iron
+
+### Search for "spider"
+GET http://localhost:3000/search?q=spider
